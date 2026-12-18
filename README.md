@@ -21,22 +21,6 @@
   - Location Services: `com.google.android.gms:play-services-location:21.4.0`
   - UI Components: AndroidX AppCompat, Material Components, ConstraintLayout
 
-## 📁 Project Structure
-
-```
-CampusFinder/
-├── app/
-│   ├── src/main/
-│   │   ├── java/com/example/campusfinder/
-│   │   │   └── MainActivity.java          # Main Activity & Map setup
-│   │   ├── res/layout/
-│   │   │   └── activity_main.xml         # Layout with MapView & Status Text
-│   │   └── AndroidManifest.xml           # Manifest & Permissions
-│   └── build.gradle.kts                   # App build script
-├── gradle/libs.versions.toml              # Version Catalog
-└── README.md
-```
-
 ## ⚙️ Setup & Installation
 
 1. **Clone the repository**:
